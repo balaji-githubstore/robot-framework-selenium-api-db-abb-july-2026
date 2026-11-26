@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.2 on win32)" generated="2026-11-26T23:43:53.546143" rpa="false" schemaversion="5">
+<suite id="s1" name="AutomationProjectVS" source="d:\Mine\Company\ABB Robot Framework July 2026\AutomationProjectVS">
+<suite id="s1-s1" name="Demo8-Rpaframework" source="d:\Mine\Company\ABB Robot Framework July 2026\AutomationProjectVS\demo8-rpaframework">
+<suite id="s1-s1-s1" name="Demo1" source="d:\Mine\Company\ABB Robot Framework July 2026\AutomationProjectVS\demo8-rpaframework\demo1.robot">
+<test id="s1-s1-s1-t1" name="TC1" line="5">
+<kw name="Open Pdf" owner="RPA.PDF">
+<arg>source_path=D:\\Mine\\Balaji Dinakaran Trainer Profile AI 2026.pdf</arg>
+<doc>Open a PDF document for reading.</doc>
+<status status="PASS" start="2026-11-26T23:43:54.039036" elapsed="0.009611"/>
+</kw>
+<kw name="Get Text From Pdf" owner="RPA.PDF">
+<msg time="2026-11-26T23:43:55.631603" level="INFO">${text} = {1: "BALAJI DINAKARAN  \nQA Specialist with AI Expertise \nMaster's in Artificial Intelligence, IrelandEmail: balajidinakaran1@gmail.com | Mobile: +91 8095672353Professional Summary:Innovative and res...</msg>
+<var>${text}</var>
+<arg>pages=1</arg>
+<doc>Get text from set of pages in source PDF document.</doc>
+<status status="PASS" start="2026-11-26T23:43:54.049531" elapsed="1.582527"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-11-26T23:43:55.632488" elapsed="0.000604"/>
+</kw>
+<status status="PASS" start="2026-11-26T23:43:54.035209" elapsed="1.598274"/>
+</test>
+<status status="PASS" start="2026-11-26T23:43:53.590437" elapsed="2.046963"/>
+</suite>
+<status status="PASS" start="2026-11-26T23:43:53.587403" elapsed="2.053555"/>
+</suite>
+<status status="PASS" start="2026-11-26T23:43:53.550782" elapsed="2.093536"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="AutomationProjectVS" id="s1" pass="1" fail="0" skip="0">AutomationProjectVS</stat>
+<stat name="Demo8-Rpaframework" id="s1-s1" pass="1" fail="0" skip="0">AutomationProjectVS.Demo8-Rpaframework</stat>
+<stat name="Demo1" id="s1-s1-s1" pass="1" fail="0" skip="0">AutomationProjectVS.Demo8-Rpaframework.Demo1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
